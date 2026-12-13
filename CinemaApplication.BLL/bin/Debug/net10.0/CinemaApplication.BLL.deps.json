@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CinemaApplication.BLL/1.0.0": {
+        "dependencies": {
+          "CinemaApplication.DAL": "1.0.0"
+        },
+        "runtime": {
+          "CinemaApplication.BLL.dll": {}
+        }
+      },
+      "CinemaApplication.DAL/1.0.0": {
+        "runtime": {
+          "CinemaApplication.DAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CinemaApplication.BLL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CinemaApplication.DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

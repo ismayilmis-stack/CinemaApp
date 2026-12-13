@@ -1,0 +1,15 @@
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\bin\Debug\net10.0\CinemaApplication.BLL.deps.json
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\bin\Debug\net10.0\CinemaApplication.BLL.dll
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\bin\Debug\net10.0\CinemaApplication.BLL.pdb
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\bin\Debug\net10.0\CinemaApplication.DAL.dll
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\bin\Debug\net10.0\CinemaApplication.DAL.pdb
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\CinemaApplication.BLL.csproj.AssemblyReference.cache
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\CinemaApplication.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\CinemaApplication.BLL.AssemblyInfoInputs.cache
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\CinemaApplication.BLL.AssemblyInfo.cs
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\CinemaApplication.BLL.csproj.CoreCompileInputs.cache
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\CinemaAp.053457D3.Up2Date
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\CinemaApplication.BLL.dll
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\refint\CinemaApplication.BLL.dll
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\CinemaApplication.BLL.pdb
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.BLL\obj\Debug\net10.0\ref\CinemaApplication.BLL.dll

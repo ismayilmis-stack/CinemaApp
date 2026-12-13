@@ -1,0 +1,4 @@
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApp\obj\Debug\net10.0\CinemaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApp\obj\Debug\net10.0\CinemaApp.AssemblyInfoInputs.cache
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApp\obj\Debug\net10.0\CinemaApp.AssemblyInfo.cs
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApp\obj\Debug\net10.0\CinemaApp.csproj.CoreCompileInputs.cache

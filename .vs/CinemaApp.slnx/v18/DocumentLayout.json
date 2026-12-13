@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3891AA80-A8C2-40AD-86FF-EB720A3AB52D}|CinemaApplication.ConsoleUI\\CinemaApplication.ConsoleUI.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.consoleui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3891AA80-A8C2-40AD-86FF-EB720A3AB52D}|CinemaApplication.ConsoleUI\\CinemaApplication.ConsoleUI.csproj|solutionrelative:cinemaapplication.consoleui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\storagetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\storagetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\cinemaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\cinemaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\dtos\\moviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\dtos\\moviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3891AA80-A8C2-40AD-86FF-EB720A3AB52D}|CinemaApplication.ConsoleUI\\CinemaApplication.ConsoleUI.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.consoleui\\cinemaapplication.consoleui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3891AA80-A8C2-40AD-86FF-EB720A3AB52D}|CinemaApplication.ConsoleUI\\CinemaApplication.ConsoleUI.csproj|solutionrelative:cinemaapplication.consoleui\\cinemaapplication.consoleui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\dtos\\ticketdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\dtos\\ticketdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\repositories\\inmemory\\inmemoryticketrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\repositories\\inmemory\\inmemoryticketrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\interfaces\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\interfaces\\iticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\cinemaapp\\dal\\repositories\\inmemory\\inmemorymovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\cinemaapp\\dal\\repositories\\inmemory\\inmemorymovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\repositories\\inmemory\\inmemorysessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\repositories\\inmemory\\inmemorysessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\repositories\\files\\filemovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\repositories\\files\\filemovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\cinemaapplication.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\cinemaapplication.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\repositories\\files\\fileticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\repositories\\files\\fileticketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\repositories\\files\\filesessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\repositories\\files\\filesessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\interfaces\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\interfaces\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.bll\\dtos\\sessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04EC4B80-D6D9-4867-8503-0B51A0A6C957}|CinemaApplication.BLL\\CinemaApplication.BLL.csproj|solutionrelative:cinemaapplication.bll\\dtos\\sessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|c:\\users\\ismayilmis\\source\\repos\\cinemaapp\\cinemaapplication.dal\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1920F959-E5AD-4A53-ACD1-C7FC63CB1CB6}|CinemaApplication.DAL\\CinemaApplication.DAL.csproj|solutionrelative:cinemaapplication.dal\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovieDto.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\DTOs\\MovieDto.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\DTOs\\MovieDto.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\DTOs\\MovieDto.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\DTOs\\MovieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T15:14:59.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\Services\\TicketService.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\Services\\TicketService.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\Services\\TicketService.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAwwIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T15:00:16.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CinemaServices.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\CinemaServices.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\CinemaServices.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\CinemaServices.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\CinemaServices.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:45:10.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CinemaApplication.ConsoleUI",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.ConsoleUI\\CinemaApplication.ConsoleUI.csproj",
+              "RelativeDocumentMoniker": "CinemaApplication.ConsoleUI\\CinemaApplication.ConsoleUI.csproj",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.ConsoleUI\\CinemaApplication.ConsoleUI.csproj",
+              "RelativeToolTip": "CinemaApplication.ConsoleUI\\CinemaApplication.ConsoleUI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-13T12:32:24.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.ConsoleUI\\Program.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.ConsoleUI\\Program.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.ConsoleUI\\Program.cs",
+              "RelativeToolTip": "CinemaApplication.ConsoleUI\\Program.cs",
+              "ViewState": "AgIAAEABAAAAAAAAAAAAAFsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:30:04.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SessionService.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\Services\\SessionService.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\Services\\SessionService.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\Services\\SessionService.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\Services\\SessionService.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAALQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:50:42.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StorageType.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\StorageType.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\StorageType.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\StorageType.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\StorageType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:01:04.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketDtos.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\DTOs\\TicketDtos.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\DTOs\\TicketDtos.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\DTOs\\TicketDtos.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\DTOs\\TicketDtos.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T15:15:52.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\Services\\ReportService.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\Services\\ReportService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAAE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T15:00:47.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\Services\\MovieService.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\Services\\MovieService.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\Services\\MovieService.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAwwHsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:59:47.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InMemoryTicketRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\InMemory\\InMemoryTicketRepositories.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Repositories\\InMemory\\InMemoryTicketRepositories.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\InMemory\\InMemoryTicketRepositories.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Repositories\\InMemory\\InMemoryTicketRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T15:09:49.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReportDtos.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\DTOs\\ReportDtos.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\DTOs\\ReportDtos.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\DTOs\\ReportDtos.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\DTOs\\ReportDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T15:01:49.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InMemoryMovieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\CinemaApp\\DAL\\Repositories\\InMemory\\InMemoryMovieRepository.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\CinemaApp\\DAL\\Repositories\\InMemory\\InMemoryMovieRepository.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\CinemaApp\\DAL\\Repositories\\InMemory\\InMemoryMovieRepository.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\CinemaApp\\DAL\\Repositories\\InMemory\\InMemoryMovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:34:07.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Interfaces\\ITicketRepository.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Interfaces\\ITicketRepository.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Interfaces\\ITicketRepository.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Interfaces\\ITicketRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA0wAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:40:19.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CinemaApplication.BLL",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\CinemaApplication.BLL.csproj",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\CinemaApplication.BLL.csproj",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\CinemaApplication.BLL.csproj",
+              "RelativeToolTip": "CinemaApplication.BLL\\CinemaApplication.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-13T14:42:58.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FileTicketRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\Files\\FileTicketRepository.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Repositories\\Files\\FileTicketRepository.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\Files\\FileTicketRepository.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Repositories\\Files\\FileTicketRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:11:28.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FileMovieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\Files\\FileMovieRepository.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Repositories\\Files\\FileMovieRepository.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\Files\\FileMovieRepository.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Repositories\\Files\\FileMovieRepository.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAmwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:10:30.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InMemorySessionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\InMemory\\InMemorySessionRepository.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Repositories\\InMemory\\InMemorySessionRepository.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\InMemory\\InMemorySessionRepository.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Repositories\\InMemory\\InMemorySessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:47:19.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Models\\Ticket.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:15:18.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FileSessionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\Files\\FileSessionRepository.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Repositories\\Files\\FileSessionRepository.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Repositories\\Files\\FileSessionRepository.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Repositories\\Files\\FileSessionRepository.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAmwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:10:51.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ISessionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\ISessionRepository.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\ISessionRepository.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\ISessionRepository.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\ISessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:50:24.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IMovieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Interfaces\\IMovieRepository.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Interfaces\\IMovieRepository.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Interfaces\\IMovieRepository.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Interfaces\\IMovieRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:47:12.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Models\\Movie.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:55:40.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SessionDto.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\DTOs\\SessionDto.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.BLL\\DTOs\\SessionDto.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.BLL\\DTOs\\SessionDto.cs",
+              "RelativeToolTip": "CinemaApplication.BLL\\DTOs\\SessionDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:49:21.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "CinemaApplication.DAL\\Models\\Session.cs",
+              "ToolTip": "C:\\Users\\ismayilmis\\source\\repos\\CinemaApp\\CinemaApplication.DAL\\Models\\Session.cs",
+              "RelativeToolTip": "CinemaApplication.DAL\\Models\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:41:03.056Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

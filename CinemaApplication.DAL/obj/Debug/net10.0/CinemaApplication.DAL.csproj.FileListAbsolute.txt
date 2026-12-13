@@ -1,0 +1,12 @@
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\bin\Debug\net10.0\CinemaApplication.DAL.deps.json
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\bin\Debug\net10.0\CinemaApplication.DAL.dll
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\bin\Debug\net10.0\CinemaApplication.DAL.pdb
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\CinemaApplication.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\CinemaApplication.DAL.AssemblyInfoInputs.cache
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\CinemaApplication.DAL.AssemblyInfo.cs
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\CinemaApplication.DAL.csproj.CoreCompileInputs.cache
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\CinemaApplication.DAL.dll
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\refint\CinemaApplication.DAL.dll
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\CinemaApplication.DAL.pdb
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\ref\CinemaApplication.DAL.dll
+C:\Users\ismayilmis\source\repos\CinemaApp\CinemaApplication.DAL\obj\Debug\net10.0\CinemaAp.FEAA11B1.Up2Date
